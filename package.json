@@ -1,0 +1,29 @@
+{
+  "name": "novaflare_lab",
+  "version": "0.0.1-alpha",
+  "description": "A place to create and experiment with potential HSR Novaflares.",
+  "homepage": "https://github.com/nickgcioffi/novaflare_lab#readme",
+  "bugs": {
+    "url": "https://github.com/nickgcioffi/novaflare_lab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nickgcioffi/novaflare_lab.git"
+  },
+  "license": "MIT",
+  "author": "Nick Cioffi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "knex": "^3.3.0",
+    "node": "^26.14.0"
+  }
+}
